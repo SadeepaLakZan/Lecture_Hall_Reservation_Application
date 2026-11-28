@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "928311162402",
+    "project_id": "lecturehall-86c23",
+    "storage_bucket": "lecturehall-86c23.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:928311162402:android:9677c1a62440b54c693c7b",
+        "android_client_info": {
+          "package_name": "com.example.lecturehallreservationapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJWzipHUXLcOtN40w-M_FrRxoj7Dqzy1s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
