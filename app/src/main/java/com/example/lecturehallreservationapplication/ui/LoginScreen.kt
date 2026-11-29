@@ -43,35 +43,7 @@ fun LoginScreen(
             )
             Spacer(modifier = Modifier.height(16.dp))
 
-            // Seed Account Info Card
-            Card(
-                modifier = Modifier.fillMaxWidth(),
-                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
-            ) {
-                Column(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(12.dp),
-                    horizontalAlignment = Alignment.CenterHorizontally
-                ) {
-                    Text(text = "💡 Seed / Demo Account", fontWeight = FontWeight.Bold, fontSize = 14.sp)
-                    Spacer(modifier = Modifier.height(4.dp))
-                    Text(text = "User ID: student1", fontSize = 13.sp)
-                    Text(text = "Password: password123", fontSize = 13.sp)
-                    Spacer(modifier = Modifier.height(8.dp))
-                    OutlinedButton(
-                        onClick = {
-                            userId = "student1"
-                            password = "password123"
-                        },
-                        modifier = Modifier.height(36.dp)
-                    ) {
-                        Text("Auto-fill Seed Credentials", fontSize = 12.sp)
-                    }
-                }
-            }
 
-            Spacer(modifier = Modifier.height(20.dp))
             OutlinedTextField(
                 value = userId,
                 onValueChange = { userId = it; errorMessage = null },
