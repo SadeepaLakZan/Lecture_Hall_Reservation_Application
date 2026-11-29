@@ -102,7 +102,8 @@ fun AppNavGraph(viewModel: AppViewModel) {
                         }
                     },
                     onNavigateToRegister = { navController.navigate("register") },
-                    onNavigateToForgot = { navController.navigate("forgot") }
+                    onNavigateToForgot = { navController.navigate("forgot") },
+                    onBack = { navController.popBackStack() }
                 )
             }
             composable("register") {
