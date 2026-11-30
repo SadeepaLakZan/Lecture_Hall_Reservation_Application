@@ -1,6 +1,5 @@
 package com.example.lecturehallreservationapplication.ui
 
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -27,6 +26,8 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.lecturehallreservationapplication.ui.components.AppLogo
+import com.example.lecturehallreservationapplication.ui.theme.BrandOrange
 import com.example.lecturehallreservationapplication.viewmodel.AppViewModel
 
 @Composable
@@ -103,7 +104,7 @@ fun LoginContent(
                 .fillMaxSize()
                 .verticalScroll(rememberScrollState())
         ) {
-            // Top Curved Banner Header (Matching Reference Image)
+            // Top Curved Banner Header with Logo Card
             Surface(
                 modifier = Modifier.fillMaxWidth(),
                 color = MaterialTheme.colorScheme.primary,
@@ -133,15 +134,19 @@ fun LoginContent(
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
                         Surface(
-                            modifier = Modifier.size(80.dp),
                             shape = RoundedCornerShape(22.dp),
-                            color = Color.White.copy(alpha = 0.15f)
+                            color = Color.White,
+                            shadowElevation = 4.dp
                         ) {
                             Box(
-                                modifier = Modifier.fillMaxSize(),
+                                modifier = Modifier.padding(horizontal = 16.dp, vertical = 10.dp),
                                 contentAlignment = Alignment.Center
                             ) {
-                                Text(text = "🏛️", fontSize = 38.sp)
+                                AppLogo(
+                                    showText = false,
+                                    navyColor = MaterialTheme.colorScheme.primary,
+                                    orangeColor = BrandOrange
+                                )
                             }
                         }
 

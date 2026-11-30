@@ -108,9 +108,18 @@ fun AppNavGraph(viewModel: AppViewModel) {
     ) { innerPadding ->
         NavHost(
             navController = navController,
-            startDestination = "welcome",
+            startDestination = "splash",
             modifier = Modifier.padding(innerPadding)
         ) {
+            composable("splash") {
+                LoadingScreen(
+                    onLoadingComplete = {
+                        navController.navigate("welcome") {
+                            popUpTo("splash") { inclusive = true }
+                        }
+                    }
+                )
+            }
             composable("welcome") {
                 WelcomeScreen(
                     onNavigateToLogin = { navController.navigate("login") },

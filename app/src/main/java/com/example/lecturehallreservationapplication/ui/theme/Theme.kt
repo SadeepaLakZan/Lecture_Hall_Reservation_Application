@@ -5,57 +5,56 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
-// Royal Indigo & Periwinkle Color Palette (Matching Reference Image)
-val PrimaryIndigo = Color(0xFF2C347C)        // Deep Royal Indigo / Navy
-val PrimaryIndigoLight = Color(0xFF3C4596)   // Light Indigo Container
-val SecondaryPeriwinkle = Color(0xFF8A8EC8)  // Soft Periwinkle Accent
-val SoftLavenderContainer = Color(0xFFEEF0FC)// Soft Lavender Background Tint
+// Official Brand Palette Extracted from Logo Image
+val BrandNavy = Color(0xFF082042)          // Deep Navy Blue from "Lecture Hall" & Logo
+val BrandOrange = Color(0xFFFF7A00)        // Vibrant Warm Orange from "Reservation" & Arc Swoosh
+val SoftIceBlue = Color(0xFFE8F2FC)        // Light Ice Blue Tint for Cards & Badges
 
-// Light Theme Surface & Outline
-val LightBackground = Color(0xFFF7F8FC)
+// Light Theme Colors
+val LightBackground = Color(0xFFF8FAFC)
 val LightSurface = Color(0xFFFFFFFF)
-val LightSurfaceVariant = Color(0xFFEEF0FA)
-val LightOutline = Color(0xFFE0E3F5)
+val LightSurfaceVariant = Color(0xFFEEF4FA)
+val LightOutline = Color(0xFFD6E4F0)
 
-// Dark Theme Surface & Outline
-val DarkBackground = Color(0xFF141731)        // Deep Indigo Dark Background
-val DarkSurface = Color(0xFF1E234B)           // Dark Indigo Card Surface
-val DarkSurfaceVariant = Color(0xFF272D5C)    // Sub-card Surface
-val DarkOutline = Color(0xFF343A6E)
+// Dark Theme Colors
+val DarkBackground = Color(0xFF061224)
+val DarkSurface = Color(0xFF0E223D)
+val DarkSurfaceVariant = Color(0xFF162D4E)
+val DarkOutline = Color(0xFF223E66)
 
 val DarkColorScheme = darkColorScheme(
-    primary = Color(0xFF7D83E8),               // Soft Indigo Lavender for Dark Mode
+    primary = Color(0xFF4C8EFF),              // Lighter Navy Accent for Dark Mode Contrast
     onPrimary = Color.White,
-    primaryContainer = Color(0xFF272D5C),
-    onPrimaryContainer = Color(0xFFDCDFFF),
-    secondary = Color(0xFF9FA3F0),
-    onSecondary = Color(0xFF141731),
+    primaryContainer = Color(0xFF0E223D),
+    onPrimaryContainer = Color(0xFFD0E3FF),
+    secondary = BrandOrange,                  // Vibrant Orange Accent
+    onSecondary = Color.White,
     background = DarkBackground,
-    onBackground = Color(0xFFF2F3FF),
+    onBackground = Color(0xFFF0F6FF),
     surface = DarkSurface,
-    onSurface = Color(0xFFF2F3FF),
+    onSurface = Color(0xFFF0F6FF),
     surfaceVariant = DarkSurfaceVariant,
-    onSurfaceVariant = Color(0xFFA8ABD6),
+    onSurfaceVariant = Color(0xFF94A8C7),
     outline = DarkOutline,
-    outlineVariant = Color(0xFF22264D),
+    outlineVariant = Color(0xFF183359),
     error = Color(0xFFFF5252)
 )
 
 val LightColorScheme = lightColorScheme(
-    primary = PrimaryIndigo,                   // Deep Royal Indigo (#2C347C)
+    primary = BrandNavy,                       // Deep Navy Blue (#082042)
     onPrimary = Color.White,
-    primaryContainer = SoftLavenderContainer,
-    onPrimaryContainer = PrimaryIndigo,
-    secondary = SecondaryPeriwinkle,
+    primaryContainer = SoftIceBlue,
+    onPrimaryContainer = BrandNavy,
+    secondary = BrandOrange,                   // Vibrant Orange Accent (#FF7A00)
     onSecondary = Color.White,
     background = LightBackground,
-    onBackground = Color(0xFF181B38),
+    onBackground = Color(0xFF0B192C),
     surface = LightSurface,
-    onSurface = Color(0xFF181B38),
+    onSurface = Color(0xFF0B192C),
     surfaceVariant = LightSurfaceVariant,
-    onSurfaceVariant = Color(0xFF656A8A),
+    onSurfaceVariant = Color(0xFF4A607A),
     outline = LightOutline,
-    outlineVariant = Color(0xFFE0E3F5),
+    outlineVariant = Color(0xFFD6E4F0),
     error = Color(0xFFD32F2F)
 )
 
