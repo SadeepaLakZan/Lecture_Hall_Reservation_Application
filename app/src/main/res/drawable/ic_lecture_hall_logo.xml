@@ -1,0 +1,85 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+
+    <!-- Outer Auditorium Shell -->
+    <path
+        android:fillColor="#082042"
+        android:pathData="M 30,20 Q 100,5 170,20 L 170,70 Q 100,85 30,70 Z" />
+
+    <!-- Projection Screen -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 50,28 L 150,28 L 150,60 L 50,60 Z" />
+
+    <!-- Graduation Cap on Screen -->
+    <path
+        android:fillColor="#082042"
+        android:pathData="M 100,34 L 125,43 L 100,52 L 75,43 Z" />
+    <path
+        android:fillColor="#082042"
+        android:pathData="M 85,47 L 85,55 Q 100,59 115,55 L 115,47 Z" />
+
+    <!-- Podium -->
+    <path
+        android:fillColor="#082042"
+        android:pathData="M 45,52 L 55,52 L 53,62 L 47,62 Z" />
+
+    <!-- Seating Rows -->
+    <path
+        android:fillColor="#0D3163"
+        android:pathData="M 35,68 Q 100,80 165,68 L 165,88 Q 100,102 35,88 Z" />
+
+    <!-- Orange Arc Swoosh -->
+    <path
+        android:strokeColor="#FF7A00"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M 20,60 Q 30,95 130,92" />
+
+    <!-- Calendar Card Background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#082042"
+        android:strokeWidth="2"
+        android:pathData="M 125,55 L 175,55 Q 180,55 180,60 L 180,95 Q 180,100 175,100 L 125,100 Q 120,100 120,95 L 120,60 Q 120,55 125,55 Z" />
+
+    <!-- Calendar Header Hooks -->
+    <path
+        android:fillColor="#082042"
+        android:pathData="M 135,50 L 139,50 L 139,57 L 135,57 Z M 161,50 L 165,50 L 165,57 L 161,57 Z" />
+
+    <!-- Calendar Grid Items -->
+    <path
+        android:fillColor="#92B4EC"
+        android:pathData="M 128,68 L 136,68 L 136,74 L 128,74 Z M 140,68 L 148,68 L 148,74 L 140,74 Z M 152,68 L 160,68 L 160,74 L 152,74 Z M 164,68 L 172,68 L 172,74 L 164,74 Z" />
+    <path
+        android:fillColor="#92B4EC"
+        android:pathData="M 128,78 L 136,78 L 136,84 L 128,84 Z M 140,78 L 148,78 L 148,84 L 140,84 Z" />
+
+    <!-- Orange Checkmark Grid Box -->
+    <path
+        android:fillColor="#FF7A00"
+        android:pathData="M 152,78 L 162,78 L 162,88 L 152,88 Z" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M 154,83 L 157,86 L 160,80" />
+
+    <!-- Clock Circle Overlay -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#082042"
+        android:strokeWidth="3"
+        android:pathData="M 172,98 A 14,14 0 1,1 172,97.9 Z" />
+    <path
+        android:strokeColor="#082042"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M 172,91 L 172,98 L 177,98" />
+
+</vector>
