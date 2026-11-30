@@ -3,14 +3,15 @@ package com.example.lecturehallreservationapplication.ui
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.DateRange
+import androidx.compose.material.icons.filled.CalendarMonth
+import androidx.compose.material.icons.filled.History
 import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.List
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavType
 import androidx.navigation.compose.*
@@ -29,11 +30,19 @@ fun AppNavGraph(viewModel: AppViewModel) {
     Scaffold(
         bottomBar = {
             if (showBottomBar) {
-                NavigationBar {
+                NavigationBar(
+                    containerColor = MaterialTheme.colorScheme.surface,
+                    tonalElevation = 6.dp
+                ) {
                     NavigationBarItem(
                         icon = { Icon(Icons.Default.Home, contentDescription = "Home") },
                         label = { Text("Home") },
                         selected = currentRoute == "dashboard",
+                        colors = NavigationBarItemDefaults.colors(
+                            selectedIconColor = MaterialTheme.colorScheme.primary,
+                            selectedTextColor = MaterialTheme.colorScheme.primary,
+                            indicatorColor = MaterialTheme.colorScheme.primaryContainer
+                        ),
                         onClick = {
                             navController.navigate("dashboard") {
                                 popUpTo(navController.graph.findStartDestination().id) { saveState = true }
@@ -43,9 +52,14 @@ fun AppNavGraph(viewModel: AppViewModel) {
                         }
                     )
                     NavigationBarItem(
-                        icon = { Icon(Icons.Default.List, contentDescription = "History") },
+                        icon = { Icon(Icons.Default.History, contentDescription = "History") },
                         label = { Text("History") },
                         selected = currentRoute == "history",
+                        colors = NavigationBarItemDefaults.colors(
+                            selectedIconColor = MaterialTheme.colorScheme.primary,
+                            selectedTextColor = MaterialTheme.colorScheme.primary,
+                            indicatorColor = MaterialTheme.colorScheme.primaryContainer
+                        ),
                         onClick = {
                             navController.navigate("history") {
                                 popUpTo(navController.graph.findStartDestination().id) { saveState = true }
@@ -55,9 +69,14 @@ fun AppNavGraph(viewModel: AppViewModel) {
                         }
                     )
                     NavigationBarItem(
-                        icon = { Icon(Icons.Default.DateRange, contentDescription = "Calendar") },
+                        icon = { Icon(Icons.Default.CalendarMonth, contentDescription = "Calendar") },
                         label = { Text("Calendar") },
                         selected = currentRoute == "calendar",
+                        colors = NavigationBarItemDefaults.colors(
+                            selectedIconColor = MaterialTheme.colorScheme.primary,
+                            selectedTextColor = MaterialTheme.colorScheme.primary,
+                            indicatorColor = MaterialTheme.colorScheme.primaryContainer
+                        ),
                         onClick = {
                             navController.navigate("calendar") {
                                 popUpTo(navController.graph.findStartDestination().id) { saveState = true }
@@ -70,6 +89,11 @@ fun AppNavGraph(viewModel: AppViewModel) {
                         icon = { Icon(Icons.Default.Settings, contentDescription = "Settings") },
                         label = { Text("Settings") },
                         selected = currentRoute == "settings",
+                        colors = NavigationBarItemDefaults.colors(
+                            selectedIconColor = MaterialTheme.colorScheme.primary,
+                            selectedTextColor = MaterialTheme.colorScheme.primary,
+                            indicatorColor = MaterialTheme.colorScheme.primaryContainer
+                        ),
                         onClick = {
                             navController.navigate("settings") {
                                 popUpTo(navController.graph.findStartDestination().id) { saveState = true }
